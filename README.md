@@ -137,6 +137,7 @@ Join Trail of Bits for a free Ethereum Office Hours session by [reserving a slot
 * [Mythril OSS](https://github.com/ConsenSys/mythril/) - Open-source security analysis tool for Ethereum smart contracts built around detector modules
 * [Securify](https://github.com/eth-sri/securify) - Static analysis tool from ChainSecurity
 * [Slither](https://github.com/trailofbits/slither) - Static analysis framework, written in Python, with detectors for many common Solidity issues
+* [OLEG x402 Smart-Contract & EVM Audits](https://x402.fored.id/) - 90 pay-per-call Base USDC security audit APIs (173 MCP tools, 13+ FiatDock services) including Solidity reentrancy/gas, ERC-4626, UUPS proxy, EIP-712 permit, and EVM wallet/proxy risk audits, plus instant web security checks at [fored.id/audit](https://fored.id/audit).
 
 ### Verification tools
 
