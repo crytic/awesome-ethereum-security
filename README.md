@@ -42,7 +42,8 @@ Join Trail of Bits for a free Ethereum Office Hours session by [reserving a slot
 * [Awesome Buggy ERC20 Tokens](https://github.com/sec-bit/awesome-buggy-erc20-tokens)
 * [EVM Analyzer Benchmark](https://github.com/ConsenSys/evm-analyzer-benchmark-suite)
 * [Not So Smart Contracts](https://github.com/trailofbits/not-so-smart-contracts)
-
+* [DeFi Security Lab](https://github.com/rdin777/defi-security-blueprint) - Runnable Foundry reproductions of nine real DeFi attack classes, each with a video, write-up, and static-analysis blind-spot analysis.
+* 
 ### Capture the Flag and Wargames
 
 * [Capture the Ether](https://capturetheether.com/)
